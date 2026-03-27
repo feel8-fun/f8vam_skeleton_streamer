@@ -1,0 +1,13 @@
+{ 
+   "licenseType" : "MIT", 
+   "creatorName" : "Feel8", 
+   "packageName" : "SkeletonStreamer", 
+   "includeVersionsInReferences" : "true", 
+   "description" : "A lightweight Virt-A-Mate plugin that detects supported scene actors, extracts key skeleton transforms, and streams them over UDP to external applications or devices.", 
+   "credits" : "Developed by Feel8. Derived in part from Yoooi0.ToySerialController. Special thanks to Yoooi0 for the original open-source contribution.", 
+   "instructions" : "Add the plugin to a VaM scene, allow it to detect supported atoms, then receive the outgoing UDP skeleton data from your external application or hardware bridge.", 
+   "promotionalLink" : "", 
+   "programVersion" : "1", 
+   "contentList" : [], 
+   "dependencies" : {}
+}

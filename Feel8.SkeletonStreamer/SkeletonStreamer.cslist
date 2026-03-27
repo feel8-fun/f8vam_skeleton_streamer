@@ -1,0 +1,10 @@
+src\Networking\UdpSkeletonSender.cs
+src\Plugin.cs
+src\Skeleton\DataTypes.cs
+src\Skeleton\DildoParser.cs
+src\Skeleton\FemaleParser.cs
+src\Skeleton\MaleParser.cs
+src\Skeleton\Parser.cs
+src\Utils\ComponentCache.cs
+src\Utils\Extensions.cs
+src\Utils\MathUtils.cs
